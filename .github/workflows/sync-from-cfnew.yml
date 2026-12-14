@@ -29,8 +29,8 @@ jobs:
 
           if [ -z "$VERSION" ]; then
           echo "错误：没拿到版本号，API 返回：$LATEST_RELEASE"
-          exit 1
-        fi
+            exit 1
+          fi
           
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "最新版本: $VERSION"
